@@ -1,0 +1,6 @@
+الحصول على APK لتطبيق bio:
+- ارفع جميع ملفات هذا المجلد إلى مستودع GitHub جديد (بما فيها .github).
+- في GitHub افتح Actions ثم Build bio Android APK واضغط Run workflow إن لم يبدأ تلقائيا.
+- بعد نجاح المهمة، افتحها وحمّل Artifact باسم bio-debug-apk.
+- فك الملف المضغوط ثم ثبّت app-debug.apk على هاتف Android.
+ملاحظة: هذه نسخة تجريبية ببيانات محلية، وليست متجرًا متزامنًا عبر الإنترنت. البناء يتطلب GitHub Actions.
